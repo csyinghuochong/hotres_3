@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1412963053
+CRC: 3363266711
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: b4c4b34ad0c18c169bf3272c23598736
+    Hash: 457b4d90a6057670af6be4d6780aa1cb
   TypeTreeHash:
     serializedVersion: 2
     Hash: feb8b967c97091a8c0f133d42662874f
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: b4c4b34ad0c18c169bf3272c23598736
+    Hash: 457b4d90a6057670af6be4d6780aa1cb
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -44,6 +44,7 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Bundles/Effect/SkillEffect/Eff_Skill_BaoZha_57.prefab
 Dependencies:
+- G:/GitWeiJing20220362/Unity/../Release/DLCBeta20220362/WJ/Android/01a3746930c785173218c7c77dcc479c.unity3d
 - G:/GitWeiJing20220362/Unity/../Release/DLCBeta20220362/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
 - G:/GitWeiJing20220362/Unity/../Release/DLCBeta20220362/WJ/Android/4b895e9fbfa266af0aab76b3614b4ea8.unity3d
 - G:/GitWeiJing20220362/Unity/../Release/DLCBeta20220362/WJ/Android/5203f2fc1fcb529ab80fcce524c07a69.unity3d

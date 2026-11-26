@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 31840039
+CRC: 2033594256
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 03ae579a522a3bef13bc6ef429c190b1
+    Hash: be43e44e1fc8cedddaedde915bc580b7
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 03ae579a522a3bef13bc6ef429c190b1
+    Hash: be43e44e1fc8cedddaedde915bc580b7
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -675,6 +675,7 @@ Assets:
 - Assets/Bundles/Icon/ItemIcon/11500202.png
 - Assets/Bundles/Icon/ItemIcon/10010101.png
 - Assets/Bundles/Icon/ItemIcon/10035004.png
+- Assets/Bundles/Icon/ItemIcon/10031019.png
 - Assets/Bundles/Icon/ItemIcon/10010053.png
 - Assets/Bundles/Icon/ItemIcon/10033012.png
 - Assets/Bundles/Icon/ItemIcon/10041106.png
@@ -1072,6 +1073,7 @@ Assets:
 - Assets/Bundles/Icon/ItemIcon/13002002.png
 - Assets/Bundles/Icon/ItemIcon/15401002.png
 - Assets/Bundles/Icon/ItemIcon/10030032.png
+- Assets/Bundles/Icon/ItemIcon/10031018.png
 - Assets/Bundles/Icon/ItemIcon/15210102.png
 - Assets/Bundles/Icon/ItemIcon/15211013.png
 - Assets/Bundles/Icon/ItemIcon/15810101.png

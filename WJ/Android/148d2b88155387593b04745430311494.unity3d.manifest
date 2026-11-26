@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 2960667381
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6d6ff7818a2e26f1d5612cd914e86419
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2612ac43db082a73502ee80f2eceb73f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6d6ff7818a2e26f1d5612cd914e86419
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/Cartoon Characters Pack3/Panda Warrior/Textures/Panda Warrior_Body_Texture_N.png
+Dependencies: []
